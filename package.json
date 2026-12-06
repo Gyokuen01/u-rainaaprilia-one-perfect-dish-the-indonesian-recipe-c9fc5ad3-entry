@@ -1,1 +1,1 @@
-{"description":"One concrete Indonesian recipe (Rawon) written to /output/entry.txt for make.fun","license":"MIT","main":"main.ts","name":"one-perfect-dish-indonesian-recipe","type":"module","version":"1.0.0"}
+{"description":"One Perfect Dish: Rawon (East Javanese black beef soup) — entry for the make.fun Indonesian Recipe Bounty","license":"MIT","main":"main.ts","name":"u-rainaaprilia-one-perfect-dish-the-indonesian-recipe-c9fc5ad3-entry","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
